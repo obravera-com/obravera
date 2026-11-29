@@ -6,6 +6,63 @@ downloads, are on the
 
 ---
 
+## 0.9.0 (November 2026)
+
+**"Verified" is now checked with our server.** A file reads verified only when
+the server confirms that its sound is the registered work, and that it carries
+the credential registered for that work, signed by that creator's key. The app
+also links to your ObraVera account, and on Windows a signed installer replaces
+the PowerShell kit.
+
+**If you registered works before 0.9.0, run Update earlier works** (Account
+tab) once. Until you do, those works read "recognised", not verified.
+
+**New**
+- **Verify asks the server.** You need a connection and your API key saved;
+  without them the result is "cannot confirm", never a judgement against the
+  file.
+- **Link the app to your account** on the new **Account** tab, with a link code
+  from app.obravera.com. Pilot testers keep their earlier works. Your API key
+  keeps working until 15 January 2027.
+- **Windows: `ObraVera-Setup.exe`**, a code-signed installer (publisher Ridgway
+  Brady). No administrator rights or PowerShell needed; your key and works are
+  copied from the kit the first time it opens.
+- **An end-user licence** replaces the pilot's beta-testing licence. You accept
+  it once.
+
+**Changed**
+- **"Add fingerprints to earlier works" is now "Update earlier works"**, and the
+  app tells you how many works need it.
+- **The recommended strength is 10–20**; 15 is still the default.
+- **Folder watching shows what it's doing** in an Activity box, and moves a copy
+  of an already-credentialed work to `Skipped/`.
+- **New credentials no longer include your email address.**
+- **C2PA signing has been removed.** Files signed with it earlier still verify.
+
+**Fixed**
+- **Windows: no more black windows flashing** while you embed or verify, and
+  folder watching no longer stops on file names in non-Latin scripts.
+- **An embed with no connection** gives a plain message; your file is unchanged.
+- **The app no longer replaces a missing signing key without asking.**
+
+**Known limitations**
+- **Windows may warn "Windows protected your PC"** for the first weeks. Under
+  More info, the publisher must be Ridgway Brady.
+- **Works embedded with AudioSeal alone read "recognised", not verified.** Use
+  Standard (audiowmark), the default.
+- **Folder watching doesn't check for an existing watermark.** Put only your own
+  unwatermarked files in a watched folder.
+- **On a Mac, one click of a mouse wheel can scroll a whole tab.** The trackpad
+  and scroll bar work normally.
+- Embedding accepts WAV and MP3 only. AudioSeal is still slow on older Intel
+  Macs. French translations of the new messages haven't been reviewed by a
+  native speaker yet.
+
+**Open source**: each download includes `THIRD-PARTY-NOTICES.txt`; sources are
+at [Third-party sources for ObraVera 0.9.0](https://github.com/obravera-com/obravera/releases/tag/third-party-sources-0.9.0).
+
+---
+
 ## 0.8.2 (October 2026)
 
 **The Intel Mac fix.** The 0.8.1 download for Intel Macs doesn't open: by
