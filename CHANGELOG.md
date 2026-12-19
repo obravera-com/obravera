@@ -73,7 +73,8 @@ tab) once. Until you do, those works read "recognised", not verified.
   file.
 - **Link the app to your account** on the new **Account** tab, with a link code
   from app.obravera.com. Pilot testers keep their earlier works. Your API key
-  keeps working until 15 January 2027.
+  keeps working, and we'll write to you before that changes. *(Corrected 19
+  December 2026: this first said until 15 January 2027.)*
 - **Windows: `ObraVera-Setup.exe`**, a code-signed installer (publisher Ridgway
   Brady). No administrator rights or PowerShell needed; your key and works are
   copied from the kit the first time it opens.
