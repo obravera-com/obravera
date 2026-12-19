@@ -6,6 +6,56 @@ downloads, are on the
 
 ---
 
+## 0.10.0 (December 2026)
+
+**No watermark over someone else's work.** Before every embed, the app now
+checks the file for a watermark that's already there. It also brings C2PA
+checking up to date, makes Compile sign the way Embed does, and fixes
+mouse-wheel scrolling on the Mac. Nothing to do after upgrading.
+
+**New**
+- **The check for an existing watermark** runs everywhere you embed: the Embed
+  tab, batches, watched folders, Quick Apply and the command line. One of your
+  own works: the app warns you first. Another creator's work, or a watermark
+  the registry doesn't know: the app refuses and changes nothing, and offers
+  **Report a mistake**. A clean file needs no connection for this check.
+- **Up-to-date C2PA checking**, with the current official trust lists and a
+  **Refresh Trust List** button on the Verify tab. Fixes a false error on some
+  M4A and MP4 files.
+
+**Changed**
+- **Compile signs the way Embed does**, with your own key and your account's
+  name, so compiled files can be registered too.
+- **A warning if this computer's key belongs to another account**, instead of
+  every registration being refused without explanation.
+- **Your licence acceptance is recorded on your account.**
+- **The AudioSeal-only warning says what you lose**, and "Update earlier works"
+  says that subfolders are checked too.
+
+**Fixed**
+- **Mac: one click of a mouse wheel scrolls one step**, not a whole tab, and
+  on macOS 12 and earlier the wheel scrolls the same way as in other apps.
+- **Folder watching no longer re-embeds files that are already watermarked.**
+- **Linking works for a pilot tester whose key changed**, and a batch's log
+  prints "Done" last.
+
+**Known limitations**
+- **Windows may warn "Windows protected your PC"** for the first weeks. Under
+  More info, the publisher must be Ridgway Brady.
+- **Works embedded with AudioSeal alone read "recognised", not verified**, and
+  some report "Verification failed" although nothing is wrong with them. Use
+  Standard (audiowmark), the default.
+- **Embedding takes a little longer** because of the new check, more on older
+  Intel Macs and in large batches.
+- Embedding accepts WAV and MP3 only. AudioSeal is still slow on older Intel
+  Macs. French translations of the new messages haven't been reviewed by a
+  native speaker yet.
+
+**Open source**: each download includes `THIRD-PARTY-NOTICES.txt`; sources are
+at [Third-party sources for ObraVera 0.10.0](https://github.com/obravera-com/obravera/releases/tag/third-party-sources-0.10.0).
+
+---
+
 ## 0.9.0 (November 2026)
 
 **"Verified" is now checked with our server.** A file reads verified only when
